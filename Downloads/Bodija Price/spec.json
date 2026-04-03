@@ -1,0 +1,11 @@
+{
+  "categories-section": "@[categories-section](categories-section)",
+  "UozRGCscaJUspkw7": "Content spec for the categories header",
+  "4it2UTvO8adglH91": "Content spec for the \"Shop by Category\" title",
+  "view-all-categories": "Interaction spec for the \"View All\" button",
+  "3sy5nyPNVlfiQvDf": "Content spec for the category grid",
+  "category-grains": "Interaction spec for the grains category card",
+  "category-seeds": "Interaction spec for the seeds category card",
+  "category-vegetables": "Interaction spec for the vegetables category card",
+  "category-fruits": "Interaction spec for the fruits category card"
+}
