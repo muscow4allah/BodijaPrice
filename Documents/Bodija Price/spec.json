@@ -1,0 +1,122 @@
+{
+  "3sy5nyPNVlfiQvDf": {
+    "contentMarkdown": "**Category Grid**\n- Grains category card\n- Seeds category card\n- Cereals category card\n- Others category card",
+    "categoryId": "17558173538962"
+  },
+  "4it2UTvO8adglH91": {
+    "contentMarkdown": "**Shop by Category Title**\n- Main section heading",
+    "categoryId": "17558173538962"
+  },
+  "UozRGCscaJUspkw7": {
+    "contentMarkdown": "**Categories Header**\n- Section title\n- View all button",
+    "categoryId": "17558173538962"
+  },
+  "app-root": {
+    "contentMarkdown": "Modern mobile-first agricultural marketplace design with clean, natural aesthetics\n\n- Theme color: Primary green (#16a34a) representing agriculture and freshness, with complementary green tones for contrast\n- Font: Inter and Poppins fonts for clean, natural, and highly readable typography that aligns with agricultural theme\n- Border radius style: Rounded corners (12px-24px) for modern, friendly appearance with card-based layouts",
+    "categoryId": "17558173538960"
+  },
+  "bottom-navigation": {
+    "contentMarkdown": "**Navigation Items**\n- Home tab\n- Search tab\n- Cart tab\n    - Cart badge indicator\n- Orders tab\n- Profile tab",
+    "categoryId": "17558173538962"
+  },
+  "cart-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Cart title\n- Clear cart button\n- Items count badge\n\n**Cart Items**\n- Product details\n- Quantity controls\n- Remove item buttons\n\n**Order Summary**\n- Subtotal breakdown\n- Delivery and service fees\n- Total amount\n- Estimated delivery time\n- Checkout button\n\n**Empty Cart State**\n- Empty cart message\n- Start shopping button",
+    "categoryId": "17558173538962"
+  },
+  "categories-section": {
+    "contentMarkdown": "@[categories-section](categories-section)",
+    "categoryId": ""
+  },
+  "category-cereals": {
+    "contentMarkdown": "**Click Event**\nNavigates to products screen filtered to show only cereals category items",
+    "categoryId": "17558173538961"
+  },
+  "category-grains": {
+    "contentMarkdown": "**Click Event**\nNavigates to products screen filtered to show only grains category items",
+    "categoryId": "17558173538961"
+  },
+  "category-others": {
+    "contentMarkdown": "**Click Event**\nNavigates to products screen filtered to show only other category items",
+    "categoryId": "17558173538961"
+  },
+  "category-seeds": {
+    "contentMarkdown": "**Click Event**\nNavigates to products screen filtered to show only seeds category items",
+    "categoryId": "17558173538961"
+  },
+  "chat-support-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Support agent info\n- Online status indicator\n- Voice and video call buttons\n\n**Chat Messages**\n- Support messages\n- User messages\n- Message timestamps\n- Read indicators\n\n**Quick Replies**\n- Predefined response buttons\n\n**Message Input**\n- Text input field\n- Attachment button\n- Emoji picker\n- Send button",
+    "categoryId": "17558173538962"
+  },
+  "checkout-button": {
+    "contentMarkdown": "**Click Event**\nNavigates to checkout screen with current cart items, delivery address form, payment method selection, and order summary",
+    "categoryId": "17558173538961"
+  },
+  "checkout-screen": {
+    "contentMarkdown": "**Checkout Form**\n- Delivery Address: Multi-line display\n  - Required\n  - Features: Change address option\n- Payment Method: Radio group selection\n  - Required\n  - Options: Card, Bank Transfer, USSD, Digital Wallet\n  - Validation: Must select one method\n- Place Order Button",
+    "categoryId": "17558173538963"
+  },
+  "home-screen": {
+    "contentMarkdown": "**Header Section**\n- Location indicator\n- App title and tagline\n- Notification bell with badge\n- Search button\n\n**Quick Stats Section**\n- Fast delivery time\n- Quality rating\n- Daily orders count\n\n**Categories Section**\n- Grains category\n- Seeds category\n- Cereals category\n- Others category\n    - View all button\n\n**Featured Products Section**\n- Premium White Rice\n- Yellow Maize\n- Melon Seeds\n    - Product ratings\n    - Add to cart buttons\n    - View all button\n\n**Promotional Banner**\n- Grand opening offer\n- Claim offer button\n\n**Recent Orders Section**\n- Latest order summary\n- Reorder button\n- View history button",
+    "categoryId": "17558173538962"
+  },
+  "message-input": {
+    "contentMarkdown": "**Chat Support Form**\n- Message Text: Single line input\n  - Optional\n  - Validation: Cannot send empty messages\n  - Features: Enter key to send, emoji picker\n- Attach File Button\n- Send Message Button\n- Quick Reply Buttons",
+    "categoryId": "17558173538963"
+  },
+  "notification-bell": {
+    "contentMarkdown": "**Click Event**\nWhen clicked, navigates to notifications screen showing all unread and read notifications with ability to mark as read and delete",
+    "categoryId": "17558173538961"
+  },
+  "notifications-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Notifications title\n- Settings button\n- Unread count badge\n- Mark all read button\n\n**Notifications List**\n- Order notifications\n- Promotion notifications\n- System notifications\n    - Delete buttons\n    - Read/unread indicators\n\n**Empty State**\n- No notifications message",
+    "categoryId": "17558173538962"
+  },
+  "place-order-button": {
+    "contentMarkdown": "**Click Event**\nProcesses order with selected payment method and delivery address, then navigates to order tracking screen to show live delivery progress",
+    "categoryId": "17558173538961"
+  },
+  "price-comparison-card": {
+    "contentMarkdown": "**Click Event**\nNavigates to price comparison screen showing real-time market prices, price history, and comparison across different markets in Ibadan",
+    "categoryId": "17558173538961"
+  },
+  "price-comparison-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Price comparison title\n- Product selector tabs\n\n**Current Price Card**\n- Product name and current price\n- Price trend indicator\n- Percentage change\n\n**Price History**\n- Today's price\n- Yesterday's price\n- Last week's price\n\n**Market Comparison**\n- Multiple market locations\n- Price and rating comparison\n- Distance information\n- Shop here buttons\n\n**Price Alert**\n- Target price input\n- Set alert button",
+    "categoryId": "17558173538962"
+  },
+  "products-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Page title\n- Filter button\n- Search input\n- Category filter tabs\n\n**Products Grid**\n- Product cards with images\n- Product names and ratings\n- Stock information\n- Pricing with discounts\n- Add to cart buttons\n\n**Empty State**\n- No products found message\n- Search suggestions",
+    "categoryId": "17558173538962"
+  },
+  "profile-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Profile title\n\n**Profile Information**\n- User avatar and name\n- Contact information\n- Edit profile button\n- Statistics grid\n\n**Loyalty Card**\n- Membership status\n- Points balance\n- Progress indicator\n\n**Recent Orders**\n- Order summaries\n- View all button\n\n**Menu Items**\n- Delivery addresses\n- Payment methods\n- Notifications\n- Loyalty program\n- Help and support\n- Privacy settings\n- App settings\n\n**Logout Section**\n- Sign out button",
+    "categoryId": "17558173538962"
+  },
+  "search-button": {
+    "contentMarkdown": "**Click Event**\nWhen clicked, navigates to the search screen with focus on search input field and displays trending searches and recent search history",
+    "categoryId": "17558173538961"
+  },
+  "search-input": {
+    "contentMarkdown": "**Search Form**\n- Search Query: Single line input\n  - Optional\n  - Validation: Real-time filtering of products\n  - Features: Voice search option, clear button\n- Voice Search Button\n- Clear Search Button",
+    "categoryId": "17558173538963"
+  },
+  "search-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Search title\n- Search input with voice option\n- Clear search button\n\n**Search Content**\n- Trending searches\n- Recent search history\n- Search results grid\n- No results state\n\n**Voice Search**\n- Listening indicator\n- Voice input feedback",
+    "categoryId": "17558173538962"
+  },
+  "tracking-screen": {
+    "contentMarkdown": "**Header Section**\n- Back navigation\n- Tracking title\n- Order status banner\n- Progress indicator\n\n**Live Tracking**\n- Map container\n- Driver information\n- Contact driver buttons\n\n**Order Timeline**\n- Progress steps\n- Completion status\n- Time stamps\n\n**Order Details**\n- Item list\n- Total amount\n- Delivery address",
+    "categoryId": "17558173538962"
+  },
+  "view-all-categories": {
+    "contentMarkdown": "**Click Event**\nNavigates to products screen showing all available categories with filtering options",
+    "categoryId": "17558173538961"
+  },
+  "voice-search-button": {
+    "contentMarkdown": "**Click Event**\nActivates voice recognition for 2 seconds, shows listening indicator, then automatically fills search input with recognized text (simulated with 'Rice')",
+    "categoryId": "17558173538961"
+  },
+  "welcome-screen": {
+    "contentMarkdown": "**Onboarding Slides**\n- Welcome slide with market introduction\n- Delivery features slide\n- Price comparison slide\n- Rewards program slide\n    - Skip button\n    - Next/Get Started button\n    - Slide indicators\n\n**Features Preview**\n- Quick delivery icon\n- Quality products icon\n- Live tracking icon",
+    "categoryId": "17558173538962"
+  }
+}
